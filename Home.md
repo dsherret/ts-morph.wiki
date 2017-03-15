@@ -1,3 +1,1 @@
-## Contributing
-
-* Mixin Pattern
+Nothing to see here yet...
